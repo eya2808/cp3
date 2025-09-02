@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='form2.css'>
+    <script src='main.js'></script>
+</head>
+<body>
+    <div class="cont">
+        <h3>Questionnaire rapide</h3>
+        <form>
+            <div class="fg">
+                <label for="name">Nom :</label>
+                <input type="text" id="name" name="name" placeholder="Votre nom" >
+            </div>
+            <div class="fg">
+                <label for="email">E-mail :</label>
+                <input type="email" id="email" name="email" placeholder="Votre e-mail">
+            </div>
+            <div class="fg">
+                <label for="q1">Quel est votre objectif principal ?</label>
+                <input type="text" id="q1" name="objectif" placeholder="Décrivez votre objectif">
+            </div>
+            <div class="fg">
+                <label for="q2">Avez-vous déjà un site web ?</label>
+                <select id="q2" name="siteweb" >
+                    <option value="">Choisissez</option>
+                    <option value="oui">Oui</option>
+                    <option value="non">Non</option>
+                </select>
+            </div>
+            <div class="fg">
+                <label for="q3">Quel est votre budget estimé ?</label>
+                <input type="text" id="q3" name="budget" placeholder="Ex: 500€ - 2000€">
+            </div>
+            <div class="fg">
+                <label for="message">Autres précisions :</label>
+                <textarea id="message" name="message" rows="4" placeholder="Votre message..."></textarea>
+            </div>
+            <button type="submit">Envoyer</button>
+        </form>
+    </div>
+</body>
+</html>

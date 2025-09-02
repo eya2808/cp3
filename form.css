@@ -1,0 +1,138 @@
+*{
+    box-sizing: border-box;
+    padding:0;
+    margin: 0;
+}
+body{
+    background-color: black;
+}
+.cont{
+    background: linear-gradient(135deg, rgba(243,166,234,0.18) 0%, rgba(159,219,252,0.15) 100%);
+    border: 2px solid #f3a6ea;
+    border-radius: 24px;
+    box-shadow: 0 4px 18px 0 rgba(159,219,252,0.18), 0 1.5px 8px 0 #f3a6ea;
+    padding: 32px 28px;
+    width: 420px;
+    margin-top: 50px ;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    color: #fff;
+}
+
+.cont h3 {
+    text-align: center;
+    color: #f3a6ea;
+    font-size: 28px;
+    text-shadow: 1px 1px 6px #9fdbfc;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.cont label {
+    font-size: 16px;
+    color: #9fdbfc;
+    font-weight: bold;
+}
+
+.cont input,.cont textarea {
+    border: 1.5px solid #f3a6ea;
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-size: 16px;
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    outline: none;
+    transition: border 0.2s, box-shadow 0.2s;
+    margin-bottom: 4px;
+}
+
+.cont input:focus,.cont textarea:focus {
+    border-color: #9fdbfc;
+    box-shadow: 0 0 8px #9fdbfc44;
+}
+
+.cont button{
+    background: linear-gradient(90deg, #f3a6ea 0%, #9fdbfc 100%);
+    color: #fff;
+    border: none;
+    border-radius: 18px;
+    padding: 12px 0;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(243,166,234,0.15);
+    transition: color 0.2s, transform 0.2s;
+    margin-top: 8px;
+}
+
+.cont button:hover {
+    background: linear-gradient(90deg, #9fdbfc 0%, #f3a6ea 100%);
+    color: #f3a6ea;
+    transform: translateY(-2px);
+}
+
+@media (min-width: 1025px) {
+    .cont {
+        width: 420px;
+        padding: 32px 28px;
+        margin-top: 60px;
+    }
+    .cont h3 {
+        font-size: 28px;
+    }
+    .cont input, .cont textarea {
+        font-size: 16px;
+    }
+    .cont button {
+        font-size: 20px;
+        padding: 12px 0;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .cont {
+        width: 90vw;
+        max-width: 380px;
+        padding: 24px 16px;
+        margin-top: 40px;
+    }
+    .cont h3 {
+        font-size: 22px;
+    }
+    .cont input, .cont textarea {
+        font-size: 15px;
+    }
+    .cont button {
+        font-size: 17px;
+        padding: 10px 0;
+    }
+}
+@media (max-width: 767px) {
+    .cont {
+        width: 98vw;
+        max-width: 98vw;
+        padding: 14px 4px;
+        margin-top: 18px;
+        border-radius: 14px;
+        gap: 10px;
+    }
+    .cont h3 {
+        font-size: 16px;
+    }
+    .cont input, .cont textarea {
+        font-size: 13px;
+        padding: 8px 8px;
+        border-radius: 8px;
+    }
+    .cont button {
+        font-size: 14px;
+        padding: 8px 0;
+        border-radius: 10px;
+    }
+}
